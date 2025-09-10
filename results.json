@@ -1,0 +1,25 @@
+{
+  "generated_at": "2025-09-10T06:17:09.429635Z",
+  "stats": {
+    "processing_time_seconds": 0.0,
+    "total_users_found": 3,
+    "total_users_after_filter": 2,
+    "mode": "demo"
+  },
+  "creators": [
+    {
+      "username": "finance_guru",
+      "profile_url": "https://x.com/finance_guru",
+      "followers": 12000,
+      "posts_last_14_days": 12,
+      "avg_posts_per_week": 6.0
+    },
+    {
+      "username": "market_watch",
+      "profile_url": "https://x.com/market_watch",
+      "followers": 7000,
+      "posts_last_14_days": 8,
+      "avg_posts_per_week": 4.0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+python-dateutil
+requests
+rich
+# optional:
+tweepy
+snscrape
+# for CrewAI integration (only if you integrate later):
+# crewai
+# litellm
